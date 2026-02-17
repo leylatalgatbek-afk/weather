@@ -1,0 +1,434 @@
+[
+  {
+    "country": "Germany",
+    "city": "Berlin",
+    "temperature": 20,
+    "feels_like": 18,
+    "humidity": 46,
+    "wind": 9,
+    "precipitation": 0
+  },
+  {
+    "country": "France",
+    "city": "Paris",
+    "temperature": 22,
+    "feels_like": 21,
+    "humidity": 50,
+    "wind": 7,
+    "precipitation": 0
+  },
+  {
+    "country": "Italy",
+    "city": "Rome",
+    "temperature": 26,
+    "feels_like": 27,
+    "humidity": 40,
+    "wind": 5,
+    "precipitation": 0
+  },
+  {
+    "country": "Spain",
+    "city": "Madrid",
+    "temperature": 28,
+    "feels_like": 30,
+    "humidity": 35,
+    "wind": 6,
+    "precipitation": 0
+  },
+  {
+    "country": "USA",
+    "city": "New York",
+    "temperature": 24,
+    "feels_like": 25,
+    "humidity": 55,
+    "wind": 8,
+    "precipitation": 1
+  },
+  {
+    "country": "Canada",
+    "city": "Toronto",
+    "temperature": 18,
+    "feels_like": 17,
+    "humidity": 60,
+    "wind": 10,
+    "precipitation": 2
+  },
+  {
+    "country": "Brazil",
+    "city": "Rio de Janeiro",
+    "temperature": 30,
+    "feels_like": 33,
+    "humidity": 70,
+    "wind": 4,
+    "precipitation": 0
+  },
+  {
+    "country": "Japan",
+    "city": "Tokyo",
+    "temperature": 27,
+    "feels_like": 29,
+    "humidity": 65,
+    "wind": 6,
+    "precipitation": 0
+  },
+  {
+    "country": "China",
+    "city": "Beijing",
+    "temperature": 25,
+    "feels_like": 26,
+    "humidity": 52,
+    "wind": 5,
+    "precipitation": 0
+  },
+  {
+    "country": "India",
+    "city": "Delhi",
+    "temperature": 35,
+    "feels_like": 39,
+    "humidity": 45,
+    "wind": 3,
+    "precipitation": 0
+  },
+  {
+    "country": "Australia",
+    "city": "Sydney",
+    "temperature": 21,
+    "feels_like": 20,
+    "humidity": 58,
+    "wind": 9,
+    "precipitation": 0
+  },
+  {
+    "country": "Turkey",
+    "city": "Istanbul",
+    "temperature": 23,
+    "feels_like": 24,
+    "humidity": 54,
+    "wind": 7,
+    "precipitation": 0
+  },
+  {
+    "country": "Kazakhstan",
+    "city": "Astana",
+    "temperature": 19,
+    "feels_like": 17,
+    "humidity": 48,
+    "wind": 11,
+    "precipitation": 0
+  },
+  {
+    "country": "South Korea",
+    "city": "Seoul",
+    "temperature": 26,
+    "feels_like": 28,
+    "humidity": 63,
+    "wind": 6,
+    "precipitation": 0
+  },
+  {
+    "country": "United Kingdom",
+    "city": "London",
+    "temperature": 17,
+    "feels_like": 16,
+    "humidity": 72,
+    "wind": 12,
+    "precipitation": 3
+  },
+  {
+    "country": "Russia",
+    "city": "Moscow",
+    "temperature": 16,
+    "feels_like": 14,
+    "humidity": 68,
+    "wind": 13,
+    "precipitation": 1
+  },
+  {
+    "country": "Mexico",
+    "city": "Mexico City",
+    "temperature": 29,
+    "feels_like": 31,
+    "humidity": 50,
+    "wind": 5,
+    "precipitation": 0
+  },
+  {
+    "country": "Argentina",
+    "city": "Buenos Aires",
+    "temperature": 23,
+    "feels_like": 24,
+    "humidity": 57,
+    "wind": 8,
+    "precipitation": 0
+  },
+  {
+    "country": "South Africa",
+    "city": "Cape Town",
+    "temperature": 19,
+    "feels_like": 18,
+    "humidity": 62,
+    "wind": 10,
+    "precipitation": 0
+  },
+  {
+    "country": "Egypt",
+    "city": "Cairo",
+    "temperature": 34,
+    "feels_like": 36,
+    "humidity": 30,
+    "wind": 4,
+    "precipitation": 0
+  },
+  {
+    "country": "Saudi Arabia",
+    "city": "Riyadh",
+    "temperature": 40,
+    "feels_like": 43,
+    "humidity": 20,
+    "wind": 3,
+    "precipitation": 0
+  },
+  {
+    "country": "Indonesia",
+    "city": "Jakarta",
+    "temperature": 31,
+    "feels_like": 35,
+    "humidity": 75,
+    "wind": 4,
+    "precipitation": 2
+  },
+  {
+    "country": "Thailand",
+    "city": "Bangkok",
+    "temperature": 33,
+    "feels_like": 37,
+    "humidity": 70,
+    "wind": 5,
+    "precipitation": 1
+  },
+  {
+    "country": "Vietnam",
+    "city": "Hanoi",
+    "temperature": 32,
+    "feels_like": 36,
+    "humidity": 72,
+    "wind": 4,
+    "precipitation": 1
+  },
+  {
+    "country": "Philippines",
+    "city": "Manila",
+    "temperature": 30,
+    "feels_like": 34,
+    "humidity": 78,
+    "wind": 6,
+    "precipitation": 2
+  },
+  {
+    "country": "Malaysia",
+    "city": "Kuala Lumpur",
+    "temperature": 31,
+    "feels_like": 35,
+    "humidity": 76,
+    "wind": 5,
+    "precipitation": 2
+  },
+  {
+    "country": "Singapore",
+    "city": "Singapore",
+    "temperature": 30,
+    "feels_like": 34,
+    "humidity": 80,
+    "wind": 4,
+    "precipitation": 1
+  },
+  {
+    "country": "Pakistan",
+    "city": "Islamabad",
+    "temperature": 36,
+    "feels_like": 40,
+    "humidity": 38,
+    "wind": 6,
+    "precipitation": 0
+  },
+  {
+    "country": "Bangladesh",
+    "city": "Dhaka",
+    "temperature": 34,
+    "feels_like": 38,
+    "humidity": 74,
+    "wind": 5,
+    "precipitation": 2
+  },
+  {
+    "country": "Ukraine",
+    "city": "Kyiv",
+    "temperature": 18,
+    "feels_like": 16,
+    "humidity": 65,
+    "wind": 9,
+    "precipitation": 1
+  },
+  {
+    "country": "Poland",
+    "city": "Warsaw",
+    "temperature": 19,
+    "feels_like": 18,
+    "humidity": 60,
+    "wind": 8,
+    "precipitation": 0
+  },
+  {
+    "country": "Netherlands",
+    "city": "Amsterdam",
+    "temperature": 17,
+    "feels_like": 16,
+    "humidity": 75,
+    "wind": 14,
+    "precipitation": 2
+  },
+  {
+    "country": "Belgium",
+    "city": "Brussels",
+    "temperature": 18,
+    "feels_like": 17,
+    "humidity": 70,
+    "wind": 12,
+    "precipitation": 1
+  },
+  {
+    "country": "Switzerland",
+    "city": "Zurich",
+    "temperature": 16,
+    "feels_like": 15,
+    "humidity": 68,
+    "wind": 7,
+    "precipitation": 1
+  },
+  {
+    "country": "Sweden",
+    "city": "Stockholm",
+    "temperature": 14,
+    "feels_like": 12,
+    "humidity": 73,
+    "wind": 15,
+    "precipitation": 2
+  },
+  {
+    "country": "Norway",
+    "city": "Oslo",
+    "temperature": 13,
+    "feels_like": 11,
+    "humidity": 78,
+    "wind": 16,
+    "precipitation": 3
+  },
+  {
+    "country": "Denmark",
+    "city": "Copenhagen",
+    "temperature": 15,
+    "feels_like": 14,
+    "humidity": 74,
+    "wind": 13,
+    "precipitation": 2
+  },
+  {
+    "country": "Finland",
+    "city": "Helsinki",
+    "temperature": 12,
+    "feels_like": 10,
+    "humidity": 80,
+    "wind": 17,
+    "precipitation": 3
+  },
+  {
+    "country": "Greece",
+    "city": "Athens",
+    "temperature": 29,
+    "feels_like": 32,
+    "humidity": 45,
+    "wind": 6,
+    "precipitation": 0
+  },
+  {
+    "country": "Portugal",
+    "city": "Lisbon",
+    "temperature": 27,
+    "feels_like": 29,
+    "humidity": 50,
+    "wind": 7,
+    "precipitation": 0
+  },
+  {
+    "country": "Chile",
+    "city": "Santiago",
+    "temperature": 22,
+    "feels_like": 23,
+    "humidity": 55,
+    "wind": 8,
+    "precipitation": 0
+  },
+  {
+    "country": "Colombia",
+    "city": "Bogotá",
+    "temperature": 21,
+    "feels_like": 22,
+    "humidity": 65,
+    "wind": 6,
+    "precipitation": 1
+  },
+  {
+    "country": "Peru",
+    "city": "Lima",
+    "temperature": 24,
+    "feels_like": 25,
+    "humidity": 60,
+    "wind": 7,
+    "precipitation": 0
+  },
+  {
+    "country": "Venezuela",
+    "city": "Caracas",
+    "temperature": 29,
+    "feels_like": 31,
+    "humidity": 68,
+    "wind": 5,
+    "precipitation": 1
+  },
+  {
+    "country": "Iran",
+    "city": "Tehran",
+    "temperature": 33,
+    "feels_like": 36,
+    "humidity": 35,
+    "wind": 4,
+    "precipitation": 0
+  },
+  {
+    "country": "Iraq",
+    "city": "Baghdad",
+    "temperature": 39,
+    "feels_like": 42,
+    "humidity": 22,
+    "wind": 3,
+    "precipitation": 0
+  },
+  {
+    "country": "UAE",
+    "city": "Dubai",
+    "temperature": 41,
+    "feels_like": 45,
+    "humidity": 25,
+    "wind": 4,
+    "precipitation": 0
+  },
+  {
+    "country": "New Zealand",
+    "city": "Auckland",
+    "temperature": 18,
+    "feels_like": 17,
+    "humidity": 66,
+    "wind": 9,
+    "precipitation": 1
+  }
+]

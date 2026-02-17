@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Weather Now</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #070b34;
+      color: white;
+      padding: 30px;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .units {
+      background: #1c1f4a;
+      border: none;
+      color: white;
+      padding: 8px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    /* HERO */
+    .hero {
+      text-align: center;
+      margin: 40px 0;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    .search-box {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .search-box input {
+      width: 300px;
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+    }
+
+    .search-box button {
+      padding: 10px 20px;
+      border-radius: 8px;
+      border: none;
+      background: #5a6cff;
+      color: white;
+      cursor: pointer;
+    }
+
+    /* MAIN LAYOUT */
+    .container {
+      display: flex;
+      gap: 30px;
+      margin-top: 30px;
+      padding-left: 200px;
+      padding-right: 200px;
+    }
+
+    .left {
+      flex: 2;
+    }
+
+    .right {
+      flex: 1;
+      background: #141842;
+      padding: 20px;
+      border-radius: 15px;
+    }
+
+    /* MAIN CARD */
+    .main-card {
+      background: linear-gradient(to right, #4b5eff, #6c4bff);
+      padding: 30px;
+      border-radius: 20px;
+    }
+
+    .remove {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .not-remove {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .temp {
+      font-size: 48px;
+    }
+
+    /* INFO CARDS */
+    .info-cards {
+      margin: 20px 0;
+    }
+    .infos {
+      display: flex;
+      gap: 15px;
+    }
+    .infosss {
+      display: flex;
+      gap: 15px;
+    }
+
+    .info {
+      background: #141842;
+      padding: 15px;
+      border-radius: 12px;
+      flex: 1;
+      text-align: center;
+    }
+    .info1 {
+      background: #141842;
+      padding: 15px;
+      border-radius: 12px;
+      flex: 1;
+      text-align: center;
+    }
+
+    .daily-title {
+      margin: 20px 0 10px;
+    }
+
+    /* DAILY */
+    .daily {
+      display: flex;
+      gap: 10px;
+    }
+    .daily-not {
+      display: flex;
+      gap: 10px;
+    }
+
+    .day {
+      background: #141842;
+      padding: 15px;
+      border-radius: 12px;
+      text-align: center;
+      width: 70px;
+      font-size: 14px;
+    }
+
+    /* HOURLY */
+    .hour {
+      background: #1c1f4a;
+      padding: 12px;
+      border-radius: 10px;
+      margin-top: 10px;
+      display: flex;
+      justify-content: space-between;
+    }
+  </style>
+  <body>
+    <header class="navbar">
+      <div class="logo">☀ Weather Now</div>
+      <button class="units">Units ▾</button>
+    </header>
+
+    <section class="hero">
+      <h1>How’s the sky looking today?</h1>
+
+      <div class="search-box">
+        <input type="text" placeholder="Search for a place..." class="input" />
+        <button class="btn">Search</button>
+      </div>
+    </section>
+
+    <main class="container">
+      <!-- LEFT SIDE -->
+      <div class="left">
+        <div class="main-card">
+          <div class="remove">
+            <div>
+              <h2>Berlin, Germany</h2>
+              <p>Tuesday, Aug 5, 2025</p>
+            </div>
+            <div class="temp">☀ 68°</div>
+          </div>
+        </div>
+
+        <div class="info-cards">
+          <div class="infos">
+            <div class="info">
+              <p>Feels Like</p>
+              <h3>64°</h3>
+            </div>
+            <div class="info">
+              <p>Humidity</p>
+              <h3>46%</h3>
+            </div>
+            <div class="info">
+              <p>Wind</p>
+              <h3>9 mph</h3>
+            </div>
+            <div class="info">
+              <p>Precipitation</p>
+              <h3>0 in</h3>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="daily-title">Daily forecast</h3>
+        <div class="daily-div">
+          <div class="daily">
+            <div class="day">Tue<br />🌧<br />68° 57°</div>
+            <div class="day">Wed<br />🌧<br />70° 59°</div>
+            <div class="day">Thu<br />☀<br />75° 57°</div>
+            <div class="day">Fri<br />⛅<br />77° 55°</div>
+            <div class="day">Sat<br />⛈<br />70° 59°</div>
+            <div class="day">Sun<br />🌧<br />77° 61°</div>
+            <div class="day">Mon<br />🌫<br />75° 59°</div>
+          </div>
+        </div>
+      </div>
+      <!-- RIGHT SIDE -->
+      <div class="right">
+        <h3>Hourly forecast</h3>
+
+        <div class="hour">3 PM <span>☁ 68°</span></div>
+        <div class="hour">4 PM <span>⛅ 68°</span></div>
+        <div class="hour">5 PM <span>☀ 68°</span></div>
+        <div class="hour">6 PM <span>☁ 66°</span></div>
+        <div class="hour">7 PM <span>🌧 66°</span></div>
+        <div class="hour">8 PM <span>🌫 64°</span></div>
+        <div class="hour">9 PM <span>🌧 63°</span></div>
+        <div class="hour">10 PM <span>☁ 63°</span></div>
+      </div>
+    </main>
+  </body>
+  <script>
+    const btn = document.querySelector(".btn");
+    const input = document.querySelector(".input");
+    const main = document.querySelector(".main-card");
+    const URL = "./data.json";
+    async function addTemp() {
+      const promise = await fetch(URL);
+      const data = await promise.json();
+
+      for (let i = 0; i < data.length; i++) {
+        const temp = document.createElement("div");
+        const cards = document.createElement("div");
+        const daily = document.createElement("div");
+        if (input.value.toLowerCase() === data[i].country.toLowerCase()) {
+          temp.innerHTML = `
+          <div class='not-remove'>
+            
+
+          <div >
+            <h2>${data[i].city}, ${data[i].country}</h2>
+            <p>Tuesday, Aug 5, 2025</p>
+          </div>
+          <div class="temp">☀ ${data[i].temperature}°</div></div>
+        `;
+          cards.innerHTML = `
+          <div class='infosss'>
+
+          <div class="info1">
+            <p>Feels Like</p>
+            <h3>${data[i].feels_like}°</h3>
+          </div>
+          <div class="info1">
+            <p>Humidity</p>
+            <h3>${data[i].humidity}%</h3>
+          </div>
+          <div class="info1">
+            <p>Wind</p>
+            <h3>${data[i].wind} mph</h3>
+          </div>
+          <div class="info1">
+            <p>Precipitation</p>
+            <h3>${data[i].precipitation} in</h3>
+          </div></div>
+        `;
+          daily.innerHTML = `
+          <div class="daily-not">
+          <div class="day">Tue<br />🌧<br />68° 57°</div>
+          <div class="day">Wed<br />🌧<br />70° 59°</div>
+          <div class="day">Thu<br />☀<br />75° 57°</div>
+          <div class="day">Fri<br />⛅<br />77° 55°</div>
+          <div class="day">Sat<br />⛈<br />70° 59°</div>
+          <div class="day">Sun<br />🌧<br />77° 61°</div>
+          <div class="day">Mon<br />🌫<br />75° 59°</div>
+        </div>
+      </div>
+          `;
+
+          document.querySelector(".daily").remove();
+          document.querySelector(".daily-div").appendChild(daily);
+          document.querySelector(".remove").remove();
+          main.appendChild(temp);
+          document.querySelector(".infos").remove();
+          const feels = document.querySelector(".info-cards");
+          feels.appendChild(cards);
+          return;
+        }
+      }
+    }
+    btn.addEventListener("click", addTemp);
+  </script>
+</html>
